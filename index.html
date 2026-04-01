@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Redirect</title>
+  <script>
+    window.onload = function() {
+      const links = [
+        "https://umn.qualtrics.com/jfe/form/SV_9uHD3p4gKsdruK2",
+        "https://umn.qualtrics.com/jfe/form/SV_37tUTgdaTA7O0aa"
+      ];
+
+      // Pick a random link
+      const randomIndex = Math.floor(Math.random() * links.length);
+
+      // Redirect
+      window.location.href = links[randomIndex];
+    };
+  </script>
+</head>
+<body>
+</body>
+</html>
